@@ -5,6 +5,7 @@ RUN npm config set allow-scripts=@opencode/cli --location=user \
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     golang-go \
+    jq \
     && rm -rf /var/lib/apt/lists/*
 
 ENV PATH="/root/go/bin:${PATH}"
